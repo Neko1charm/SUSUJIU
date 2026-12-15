@@ -1,6 +1,16 @@
 {
   "product": "susujji-online",
   "version": "2.2",
-  "sha256": "0fcd874711f82fdb159a8ab861e1d16ef757344b2320e42fd2e553c85884f4ca",
-  "notes": "点击封面标题旁的小酥酥叽，即可手动检查更新。"
+  "sha256": "7b6761ba4dbc2a3438d5dcabea583394e65f214a21f8a9a2189d829385734878",
+  "notes": "点击封面标题旁的小酥酥叽，同时检查脚本和配套正则。首次升级后请再点一次，检查正则是否需要安装或更新。",
+  "regex": {
+    "version": "2.1",
+    "id": "4a6ed9e9-e62e-4407-aeb0-925b99be7492",
+    "sha256": "6640eec6d3e807ae3ff1570898c880bfa4a9ddfee7d5fc47ec9fda007801ebc6",
+    "known": {
+      "8e440f41b1d9bad04863ebf8c3e2d00ae51118d47668a95bf7cc77febc6a5534": "1.0",
+      "caa0dcec4ed2a05b2f3fe5c501091d3d33ee1a33ebfd2226d9a4c0e6c19a40d4": "2.0",
+      "d3a74a69c68ec217145ad61b8438d2b16ea0b452a92b04409641d4f75867d7b9": "2.1"
+    }
+  }
 }
