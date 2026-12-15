@@ -1,0 +1,18 @@
+{
+    "id": "4a6ed9e9-e62e-4407-aeb0-925b99be7492",
+    "scriptName": "❤酥酥叽2.1❤",
+    "findRegex": "/<(phone|social|life|game|lockscreen)\\b(?<!<!--(?:(?!-->)[\\s\\S])*)[^>]*>[\\s\\S]*?<\\/\\1\\s*>|【(手机|社媒|生活|游戏|锁屏)(?<!<!--(?:(?!-->)[\\s\\S])*)(?:[|｜][^】\\r\\n]*)?】[\\s\\S]*?【\\/\\2】|^[ \\t]*分享(?<!<!--(?:(?!-->)[\\s\\S])*)(?:给|至)[^：:\\r\\n]+[：:]\\s*\\[音乐[|｜][^|｜\\]\\r\\n]+[|｜][^\\]\\r\\n]+\\][ \\t]*$/gm",
+    "replaceString": "\n\n<details class=\"susujji-slot-v3\">\n<summary>第二世界链接中......</summary>\n<pre style=\"margin:0;white-space:pre-wrap\"><textarea class=\"susujji-source-v3\" style=\"display:block;width:100%;min-height:160px\" readonly>$0</textarea></pre>\n</details>\n\n",
+    "trimStrings": [],
+    "placement": [
+        1,
+        2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+}
