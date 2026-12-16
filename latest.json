@@ -1,7 +1,7 @@
 {
   "product": "susujji-online",
   "version": "2.2",
-  "sha256": "7b6761ba4dbc2a3438d5dcabea583394e65f214a21f8a9a2189d829385734878",
+  "sha256": "dc00e5333abcc6d8452001ab411f93a7b21f1776ed25e96e223b591e419f16f6",
   "notes": "点击封面标题旁的小酥酥叽，同时检查脚本和配套正则。首次升级后请再点一次，检查正则是否需要安装或更新。",
   "regex": {
     "version": "2.1",
