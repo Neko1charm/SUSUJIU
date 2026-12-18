@@ -1,6 +1,15 @@
-# 酥酥叽 2.2
+# 酥酥叽 2.3
 
-[下载酒馆助手脚本 2.2](https://raw.githubusercontent.com/Neko1charm/SUSUJIU/main/versions/2.2.json) · [配套正则 2.1](https://raw.githubusercontent.com/Neko1charm/SUSUJIU/main/versions/regex-2.1.json)
+[下载酒馆助手脚本 2.3](https://raw.githubusercontent.com/Neko1charm/SUSUJIU/main/versions/2.3.json) · [配套正则 2.1](https://raw.githubusercontent.com/Neko1charm/SUSUJIU/main/versions/regex-2.1.json)
+
+## 2.3 更新内容
+
+- **表情分组**　可多选人物，设为「仅他们可用」或「仅他们不可用」。旧权限自动归组，原编号不变。图片跨卡共用，分组按角色卡保存。
+- **整理表情**　可按人物查看可用表情，集中补写缺失的说明。导入后可一键选中本次新增的图片，批量移组。新增 Word 文档链接导入。
+- **头像库**　在「线上资料」里开启，默认关闭。支持批量上传、移出，聊天和社媒都能选用。头像库跨卡共用，不随脚本导出。
+- **其他优化**　精简重复提示词，线上资料前置，表情库置底。优化音乐播放，直接点歌不再唤起悬浮窗。
+
+## 安装与更新
 
 将脚本 JSON 导入酒馆助手的全局脚本库，只启用一份。点击封面标题旁的小酥酥叽检查更新，缺少正则时选择「安装正则」，保存后刷新酒馆。
 
