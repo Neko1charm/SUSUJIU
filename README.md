@@ -1,12 +1,19 @@
-# 酥酥叽 3.0
+# 酥酥叽 3.1
 
-[下载酒馆助手脚本 3.0](https://raw.githubusercontent.com/Neko1charm/SUSUJIU/main/versions/3.0.json) · [配套正则 3.0](https://raw.githubusercontent.com/Neko1charm/SUSUJIU/main/versions/regex-3.0.json)
+[下载酒馆助手脚本 3.1](https://raw.githubusercontent.com/Neko1charm/SUSUJIU/main/versions/3.1.json) · [配套正则 3.0](https://raw.githubusercontent.com/Neko1charm/SUSUJIU/main/versions/regex-3.0.json)
 
-## 从 2.3 更新
+## 3.1 更新内容
 
-改过提示词的朋友记得先备份。点封面标题旁的小酥酥叽，选「立即更新」，更新后刷新酒馆就好。
+- 修复锁屏通知自动退回的问题
+- 优化社媒翻译，原文和译文可一键切换，评论、回复优先显示翻译。
 
-没装过正则就选「更新并安装」。
+## 怎么更新
+
+已装 3.0 正则的朋友，点「立即更新」就好，正则不用换。
+
+如果你在撤回前已经装了 3.1，请从上方重新下载脚本并替换旧版，确保只启用一份。同版本不会提示更新。
+
+从旧版升级，先备份自己改过的提示词。点封面标题旁的小酥酥叽，选「立即更新」。没装过正则就选「更新并安装」。更新后刷新酒馆。
 
 ## 3.0 更新内容
 
